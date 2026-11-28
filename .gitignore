@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+.agents/
+*SKILL.md
+docs/SKILL.md
+*.pcap
+*.pcapng
+*.cap
+data/captures/*
+!data/captures/.gitkeep
+*.exe
+*.log
